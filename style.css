@@ -34,3 +34,8 @@ details { border-top: 1px solid var(--line); padding: 14px 0; }
 details summary { cursor: pointer; font-weight: 600; }
 details p { margin: 10px 0 0; }
 @media (max-width: 520px) { .hero h1 { font-size: 32px; } .shots img { height: 380px; } }
+
+/* Tsumiki pages: the app icon's indigo, and the icon itself as the brand mark */
+.tsumiki { --accent: #2b408c; }
+@media (prefers-color-scheme: dark) { .tsumiki { --accent: #94a8ff; } }
+img.mark { background: none; }
