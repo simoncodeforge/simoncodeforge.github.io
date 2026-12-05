@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tsumiki: flashcards with spaced repetition for iPhone and iPad</title>
+<meta name="description" content="Tsumiki is a flashcard app for iPhone and iPad with FSRS spaced repetition: each card comes back just before you'd forget it. For languages, exams and any subject. Free to study, one-time unlock, no subscription.">
+<link rel="canonical" href="https://simoncodeforge.github.io/tsumiki/">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/tsumiki/img/icon.png">
+<meta name="theme-color" content="#2b408c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Codeforge">
+<meta property="og:title" content="Tsumiki: flashcards that remember for you">
+<meta property="og:description" content="Spaced repetition for any subject. Your decks stay on your device, backed up every day. Free to study, no subscription.">
+<meta property="og:url" content="https://simoncodeforge.github.io/tsumiki/">
+<meta property="og:image" content="https://simoncodeforge.github.io/tsumiki/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tsumiki app icon and a flashcard: comer, to eat">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6843369904">
+<link rel="stylesheet" href="/style.css">
+<!-- At launch: make the badge below a link to https://apps.apple.com/app/id6843369904 (drop "soon"),
+     and add "downloadUrl" and "installUrl" with that address to the SoftwareApplication data. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Tsumiki: Flashcards & Study",
+  "alternateName": "Tsumiki",
+  "operatingSystem": "iOS 26.1 or later, iPadOS 26.1 or later",
+  "applicationCategory": "EducationalApplication",
+  "description": "A flashcard app with FSRS spaced repetition for languages, exams and any subject. Each card comes back just before you'd forget it. Decks stay on your device with daily backups. Free to study, with a one-time unlock for unlimited decks, CSV import and export, a daily reminder and progress stats. No subscription.",
+  "image": "https://simoncodeforge.github.io/tsumiki/img/icon.png",
+  "screenshot": "https://simoncodeforge.github.io/tsumiki/img/01-remember.jpg",
+  "url": "https://simoncodeforge.github.io/tsumiki/",
+  "inLanguage": ["en", "sv", "de", "es", "fr", "ja"],
+  "author": { "@type": "Organization", "name": "Codeforge", "url": "https://simoncodeforge.github.io/" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How does Tsumiki decide when a card comes back?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Tsumiki uses spaced repetition with FSRS, a modern scheduling method. After you rate a card Again, Hard, Good or Easy, it works out when you are about to forget it and shows it again just before then. Each answer button shows when the card will come back." } },
+    { "@type": "Question", "name": "Is Tsumiki only for learning Japanese?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Tsumiki (積み木) is Japanese for building blocks, but the app is for any subject: languages, medicine, law, history, music theory, or anything else that fits on a card." } },
+    { "@type": "Question", "name": "Can I bring my cards from Anki or Quizlet?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, with the one-time unlock. Tsumiki imports CSV and text files with one card per line, including notes exported from Anki as plain text and sets exported from Quizlet. The cards start as new, since progress from other apps isn't imported." } },
+    { "@type": "Question", "name": "Can I lose my decks?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Tsumiki is built so that you don't. Every answer is saved on your device right away, the app keeps automatic daily backups for 7 days, deleted decks wait 30 days in Recently Deleted, and you can save a backup file to Files or iCloud Drive. Restoring a backup only adds decks; it never replaces the ones you have." } },
+    { "@type": "Question", "name": "Is there a subscription?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Studying is free, with up to 3 decks and as many cards as you like. A one-time unlock adds unlimited decks, CSV import and export, a daily reminder and progress stats, shared with up to five family members through Family Sharing." } },
+    { "@type": "Question", "name": "Does Tsumiki collect my data?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. There is no account, no analytics and no tracking. Your decks and progress stay on your device." } }
+  ]
+}
+</script>
+</head>
+<body class="tsumiki">
+<main>
+<section class="hero">
+<img class="icon" src="img/icon.png" alt="Tsumiki app icon" width="112" height="112">
+<h1>Tsumiki</h1>
+<p class="tagline">Flashcards that remember for you.</p>
+<p class="muted">Spaced repetition for any subject. Free to study, no subscription.</p>
+<span class="badge soon">Coming soon to the App Store</span>
+<p class="muted">For iPhone and iPad. Not available in the EU yet.</p>
+</section>
+
+<div class="shots" aria-label="Screenshots">
+<img src="img/01-remember.jpg" alt="A flashcard with the Spanish word comer and its answer, to eat, above the buttons Again, Hard, Good and Easy, each showing when the card comes back" width="506" height="1100" loading="lazy">
+<img src="img/02-any-subject.jpg" alt="A deck of Spanish cards with tags and a search field" width="506" height="1100" loading="lazy">
+<img src="img/03-progress.jpg" alt="Stats with a day streak, 85% retention and charts of the last 30 days and the next 14 days" width="506" height="1100" loading="lazy">
+<img src="img/04-never-lost.jpg" alt="Settings with a daily reminder, saved and automatic backups, and Recently Deleted" width="506" height="1100" loading="lazy">
+<img src="img/05-no-subscription.jpg" alt="The deck list with a Spanish deck and a biology exam deck" width="506" height="1100" loading="lazy">
+</div>
+
+<h2>Study a few minutes a day and keep what you learn</h2>
+<p>Most of what you learn is gone within days unless you see it again at the right moment. Tsumiki shows each card just before you would forget it, so a few minutes a day is enough to keep everything you've learned. Languages, medicine, law, history, music theory: if it fits on a card, Tsumiki can help you learn it. Tsumiki (積み木) is Japanese for building blocks: you build what you know one card at a time.</p>
+
+<div class="grid">
+<div class="card"><h3>Spaced repetition with FSRS</h3><p>Rate each card Again, Hard, Good or Easy and see exactly when it will come back. You choose how many new cards a day, so a busy week never turns into a pile-up.</p></div>
+<div class="card"><h3>Decks that never disappear</h3><p>Every answer is saved the moment you make it. Automatic daily backups, a backup file you can keep in Files or iCloud Drive, and 30 days in Recently Deleted.</p></div>
+<div class="card"><h3>Make cards fast</h3><p>The editor stays open and keeps your tags. Search every card, edit without losing progress, and pause cards you don't need right now.</p></div>
+<div class="card"><h3>Hear every card</h3><p>Have the front or back read aloud in dozens of languages, with the voices built into your device.</p></div>
+<div class="card"><h3>iPhone and iPad</h3><p>Works offline, with no account. A keyboard works too: space shows the answer, 1 to 4 rate it. Supports larger text, VoiceOver and Dark Mode.</p></div>
+<div class="card"><h3>Private</h3><p>No account, no analytics, no tracking. Your decks stay on your device.</p></div>
+</div>
+
+<h2>Free to study. Pay once for more.</h2>
+<div class="grid">
+<div class="card"><h3>Free</h3><p>Up to 3 decks with as many cards as you like, spaced repetition with no limits, read aloud, tags, search, backups and Recently Deleted.</p></div>
+<div class="card"><h3>One-time unlock</h3><p>Unlimited decks, import from CSV and text files (including exports from Anki and Quizlet), CSV export, a daily reminder that says how many cards are waiting, and progress stats. No subscription, shared with your family.</p></div>
+</div>
+
+<h2>Questions</h2>
+<details><summary>How does Tsumiki decide when a card comes back?</summary><p>Tsumiki uses spaced repetition with FSRS, a modern scheduling method. After you rate a card Again, Hard, Good or Easy, it works out when you are about to forget it and shows it again just before then. Each answer button shows when the card will come back.</p></details>
+<details><summary>Is Tsumiki only for learning Japanese?</summary><p>No. Tsumiki (積み木) is Japanese for building blocks, but the app is for any subject: languages, medicine, law, history, music theory, or anything else that fits on a card.</p></details>
+<details><summary>Can I bring my cards from Anki or Quizlet?</summary><p>Yes, with the one-time unlock. Tsumiki imports CSV and text files with one card per line, including notes exported from Anki as plain text and sets exported from Quizlet. The cards start as new, since progress from other apps isn't imported. The <a href="/tsumiki/support/">support page</a> shows how.</p></details>
+<details><summary>Can I lose my decks?</summary><p>Tsumiki is built so that you don't. Every answer is saved on your device right away, the app keeps automatic daily backups for 7 days, deleted decks wait 30 days in Recently Deleted, and you can save a backup file to Files or iCloud Drive. Restoring a backup only adds decks; it never replaces the ones you have.</p></details>
+<details><summary>Is there a subscription?</summary><p>No. Studying is free, with up to 3 decks and as many cards as you like. A one-time unlock adds unlimited decks, CSV import and export, a daily reminder and progress stats, shared with up to five family members through Family Sharing.</p></details>
+<details><summary>Does Tsumiki collect my data?</summary><p>No. There is no account, no analytics and no tracking. Your decks and progress stay on your device. Read the <a href="/tsumiki/privacy/">privacy policy</a>.</p></details>
+<details><summary>Which devices does it run on?</summary><p>iPhone and iPad with iOS 26.1 or later. The app is in English, Swedish, German, Spanish, French and Japanese.</p></details>
+
+<footer><a href="/tsumiki/support/">Support</a> · <a href="/tsumiki/privacy/">Privacy policy</a> · <a href="/">Codeforge</a></footer>
+</main>
+</body>
+</html>
