@@ -41,6 +41,6 @@ details p { margin: 10px 0 0; }
 img.mark { background: none; }
 
 /* Lghtr pages: the app icon's teal, on the icon's soft mint wash */
-.lghtr { --accent: #1F9E89; }
-body.lghtr { background: linear-gradient(180deg, #F7FAF8, #DDF2EA); }
-@media (prefers-color-scheme: dark) { .lghtr { --accent: #5AD6BB; } body.lghtr { background: var(--bg); } }
+.lghtr { --accent: #C0582B; }
+body.lghtr { background: linear-gradient(180deg, #FAF4EB, #F0DFC8); }
+@media (prefers-color-scheme: dark) { .lghtr { --accent: #F08A5D; } body.lghtr { background: #141210; } }
