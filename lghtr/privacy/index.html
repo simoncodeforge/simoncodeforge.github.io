@@ -41,8 +41,8 @@
 <h2>On-device analysis</h2>
 <p>Every scan runs on your device. Lghtr uses Apple's Vision framework to group similar shots and to judge sharpness and faces, and PhotoKit to read your library and to ask iOS to delete items. Your photos are never uploaded, and no part of them is sent to a server for analysis. The signatures Vision computes to compare photos are kept in memory only while Lghtr is open, and are never saved.</p>
 
-<h2>What leaves your device, and only when you view a photo</h2>
-<p>Lghtr has no servers. The only time it causes a network request is when you view a photo that lives only in iCloud: if your library is optimised to save space, Apple's own iCloud Photos downloads that photo so you can see it. That download is Apple's, and it is covered by Apple's privacy policy. Lghtr itself sends nothing.</p>
+<h2>Network requests, all of them Apple's</h2>
+<p>Lghtr has no servers and never uploads your photos. It causes a network request in two cases, both handled by Apple: when you browse photos that live only in iCloud (if your library is optimised to save space, Apple's own iCloud Photos downloads a preview so you can see it), and when you buy or restore the unlock (see Purchases below). Those requests are covered by Apple's privacy policy. Lghtr itself sends nothing.</p>
 
 <h2>Purchases</h2>
 <p>The one-time unlock is sold through the App Store and handled by Apple's StoreKit. Apple processes the payment; we never see your name, payment details or Apple Account. Lghtr asks the App Store on your device whether the unlock has been purchased, and nothing else.</p>
