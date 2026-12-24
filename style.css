@@ -44,3 +44,8 @@ img.mark { background: none; }
 .lghtr { --accent: #C0582B; }
 body.lghtr { background: linear-gradient(180deg, #FAF4EB, #F0DFC8); }
 @media (prefers-color-scheme: dark) { .lghtr { --accent: #F08A5D; } body.lghtr { background: #141210; } }
+
+/* Read My Page: the app icon's pine green, on a soft paper wash */
+.readmypage { --accent: #1F6B57; }
+body.readmypage { background: linear-gradient(180deg, #F6F8F3, #DDE9E0); }
+@media (prefers-color-scheme: dark) { .readmypage { --accent: #7CC7B0; } body.readmypage { background: #101412; } }
